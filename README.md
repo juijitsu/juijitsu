@@ -27,7 +27,7 @@
 - **[agentic-course](https://github.com/juijitsu/agentic-course)** &mdash; A twenty-day course on agentic systems: nine architectural layers, a design method, and... `2026-09-02`
 - **[leadqual](https://github.com/juijitsu/leadqual)** &mdash; Webhook lead qualification agent: n8n posts a lead, Claude scores it against a rubric,... `2026-07-20`
 
-<sub>Refreshed automatically on 2026-11-29 (UTC).</sub>
+<sub>Refreshed automatically on 2026-11-30 (UTC).</sub>
 <!--END_SECTION:now-building-->
 
 <div align="center">
@@ -104,9 +104,9 @@
 <!--START_SECTION:quote-->
 <table><tr><td>
 
-> *If you were given the chance to redo your life, would you take it?*
+> *People who call others stupid are usually more stupid. But I'm stupid, so I'll say it anyways...YOU'RE STUPID!*
 >
-> **Iori Nagase** &mdash; Kokoro Connect
+> **Shizuo Heiwajima** &mdash; Durarara!!
 
 </td></tr></table>
 <!--END_SECTION:quote-->
