@@ -27,7 +27,7 @@
 - **[agentic-course](https://github.com/juijitsu/agentic-course)** &mdash; A twenty-day course on agentic systems: nine architectural layers, a design method, and... `2026-09-02`
 - **[leadqual](https://github.com/juijitsu/leadqual)** &mdash; Webhook lead qualification agent: n8n posts a lead, Claude scores it against a rubric,... `2026-07-20`
 
-<sub>Refreshed automatically on 2026-12-03 (UTC).</sub>
+<sub>Refreshed automatically on 2026-12-04 (UTC).</sub>
 <!--END_SECTION:now-building-->
 
 <div align="center">
@@ -104,9 +104,9 @@
 <!--START_SECTION:quote-->
 <table><tr><td>
 
-> *With a keen eye for detail one truth always prevails.*
+> *Power is not the only connection you can have. This world is filled with much warmer things.*
 >
-> **Shinichi Kudou** &mdash; Case Closed
+> **Minerva Orland** &mdash; Fairy Tail
 
 </td></tr></table>
 <!--END_SECTION:quote-->
