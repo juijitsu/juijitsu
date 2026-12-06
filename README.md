@@ -27,7 +27,7 @@
 - **[agentic-course](https://github.com/juijitsu/agentic-course)** &mdash; A twenty-day course on agentic systems: nine architectural layers, a design method, and... `2026-09-02`
 - **[leadqual](https://github.com/juijitsu/leadqual)** &mdash; Webhook lead qualification agent: n8n posts a lead, Claude scores it against a rubric,... `2026-07-20`
 
-<sub>Refreshed automatically on 2026-12-05 (UTC).</sub>
+<sub>Refreshed automatically on 2026-12-06 (UTC).</sub>
 <!--END_SECTION:now-building-->
 
 <div align="center">
@@ -104,9 +104,9 @@
 <!--START_SECTION:quote-->
 <table><tr><td>
 
-> *If strength is justice, then is powerlessness a crime?*
+> *People aren't so simple that they can accept anything and everything.*
 >
-> **Lelouch Lamperouge** &mdash; Code Geass: Lelouch of the Rebellion
+> **Guy Cecil** &mdash; Tales of the Abyss
 
 </td></tr></table>
 <!--END_SECTION:quote-->
