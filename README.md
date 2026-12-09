@@ -27,7 +27,7 @@
 - **[agentic-course](https://github.com/juijitsu/agentic-course)** &mdash; A twenty-day course on agentic systems: nine architectural layers, a design method, and... `2026-09-02`
 - **[leadqual](https://github.com/juijitsu/leadqual)** &mdash; Webhook lead qualification agent: n8n posts a lead, Claude scores it against a rubric,... `2026-07-20`
 
-<sub>Refreshed automatically on 2026-12-08 (UTC).</sub>
+<sub>Refreshed automatically on 2026-12-09 (UTC).</sub>
 <!--END_SECTION:now-building-->
 
 <div align="center">
@@ -104,9 +104,9 @@
 <!--START_SECTION:quote-->
 <table><tr><td>
 
-> *Now that just looks horrible. It's like some feudal society. If that's what it takes to make friends in this world, forever alone is fine by me.*
+> *Nobody can make someone who isn't trying to be happy into someone that's happy*
 >
-> **Hachiman Hikigaya** &mdash; My Teen Romantic Comedy SNAFU
+> **Tsubasa Hanekawa** &mdash; Owarimonogatari
 
 </td></tr></table>
 <!--END_SECTION:quote-->
