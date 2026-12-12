@@ -27,7 +27,7 @@
 - **[agentic-course](https://github.com/juijitsu/agentic-course)** &mdash; A twenty-day course on agentic systems: nine architectural layers, a design method, and... `2026-09-02`
 - **[leadqual](https://github.com/juijitsu/leadqual)** &mdash; Webhook lead qualification agent: n8n posts a lead, Claude scores it against a rubric,... `2026-07-20`
 
-<sub>Refreshed automatically on 2026-12-11 (UTC).</sub>
+<sub>Refreshed automatically on 2026-12-12 (UTC).</sub>
 <!--END_SECTION:now-building-->
 
 <div align="center">
@@ -104,9 +104,9 @@
 <!--START_SECTION:quote-->
 <table><tr><td>
 
-> *Like, wow, don't I make like the COOLEST girl?*
+> *I like people who put in effort, even if they're not good at it.*
 >
-> **Kojirou** &mdash; Pokémon
+> **Mitsukuni Haninozuka** &mdash; Ouran High School Host Club
 
 </td></tr></table>
 <!--END_SECTION:quote-->
