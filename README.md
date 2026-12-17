@@ -27,7 +27,7 @@
 - **[agentic-course](https://github.com/juijitsu/agentic-course)** &mdash; A twenty-day course on agentic systems: nine architectural layers, a design method, and... `2026-09-02`
 - **[leadqual](https://github.com/juijitsu/leadqual)** &mdash; Webhook lead qualification agent: n8n posts a lead, Claude scores it against a rubric,... `2026-07-20`
 
-<sub>Refreshed automatically on 2026-12-16 (UTC).</sub>
+<sub>Refreshed automatically on 2026-12-17 (UTC).</sub>
 <!--END_SECTION:now-building-->
 
 <div align="center">
@@ -104,9 +104,9 @@
 <!--START_SECTION:quote-->
 <table><tr><td>
 
-> *When you get anxious about the future, it is better not to think about it. The more you think about it the more anxious you'll get. Of course it's important to think about what lies ahead, too, but if you only look at what's down the road, you'll get tangled by the "laundry" by your feet and fall, won't you? You see, it's also important to think about what you can do now. What you can do today, and if you keep washing things one at a time, you'll be done before you know it. Sometimes the anxiety will start to well up, but when it does... take a little break. Read a book, watch tv, or eat soumen with everyone.*
+> *My role is to darken souls, even pure ones, until they become pitch black. By doing so, you can stay beautiful and shine bright, Mother. I do everything because of my love for you.*
 >
-> **Sohma Shigure** &mdash; Fruits Basket
+> **Sakuya Tougane** &mdash; Psycho-Pass 2
 
 </td></tr></table>
 <!--END_SECTION:quote-->
