@@ -27,7 +27,7 @@
 - **[agentic-course](https://github.com/juijitsu/agentic-course)** &mdash; A twenty-day course on agentic systems: nine architectural layers, a design method, and... `2026-09-02`
 - **[leadqual](https://github.com/juijitsu/leadqual)** &mdash; Webhook lead qualification agent: n8n posts a lead, Claude scores it against a rubric,... `2026-07-20`
 
-<sub>Refreshed automatically on 2026-12-22 (UTC).</sub>
+<sub>Refreshed automatically on 2026-12-23 (UTC).</sub>
 <!--END_SECTION:now-building-->
 
 <div align="center">
@@ -104,9 +104,9 @@
 <!--START_SECTION:quote-->
 <table><tr><td>
 
-> *There is no such thing as being born into the world to be alone.*
+> *Showing your back in a battle? You've become a fool Yoruichi!*
 >
-> **Saul Jaguar D** &mdash; One Piece
+> **Soi Fon** &mdash; Bleach
 
 </td></tr></table>
 <!--END_SECTION:quote-->
