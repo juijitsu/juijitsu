@@ -27,7 +27,7 @@
 - **[agentic-course](https://github.com/juijitsu/agentic-course)** &mdash; A twenty-day course on agentic systems: nine architectural layers, a design method, and... `2026-09-02`
 - **[leadqual](https://github.com/juijitsu/leadqual)** &mdash; Webhook lead qualification agent: n8n posts a lead, Claude scores it against a rubric,... `2026-07-20`
 
-<sub>Refreshed automatically on 2026-12-24 (UTC).</sub>
+<sub>Refreshed automatically on 2026-12-25 (UTC).</sub>
 <!--END_SECTION:now-building-->
 
 <div align="center">
@@ -104,9 +104,9 @@
 <!--START_SECTION:quote-->
 <table><tr><td>
 
-> *Look well at Integra’s “battle”, Police girl! Integra cut herself open, shed her own blood… and chose to fight for her life. Giving up kills people. When people reject giving up… they finally win the right to transcend humanity. “Never give up, even if it means death”… that is the pride and dignity of our master.*
+> *The prince's ice cream - it's an indirect kiss!*
 >
-> **Alucard** &mdash; Hellsing
+> **Su** &mdash; Shugo Chara
 
 </td></tr></table>
 <!--END_SECTION:quote-->
